@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en" data-accent="acid">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Varun Shah — AI &amp; Data Science</title>
+<meta name="description" content="Second-year AI &amp; Data Science student at DJ Sanghvi College of Engineering. Algorithms and C++, the maths underneath machine learning, SQL, and hand-written front end.">
+<meta name="theme-color" content="#08080a">
+
+<!-- Open Graph / social preview. Point og:image at a 1200x630 image you add later. -->
+<meta property="og:title" content="Varun Shah — AI &amp; Data Science">
+<meta property="og:description" content="Second-year AI &amp; Data Science student at DJ Sanghvi. Algorithms and C++, maths, SQL, and hand-written front end.">
+<meta property="og:type" content="website">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+
+<!-- If JavaScript never runs, unhide everything and drop the preloader. -->
+<noscript><style>
+  .loader, .cursor, .progress { display: none !important; }
+  body.is-loading { overflow: auto !important; height: auto !important; }
+  [data-reveal] { opacity: 1 !important; transform: none !important; }
+  .split__bar i { transform: none !important; }
+  .topics__sticky { position: static; height: auto; }
+</style></noscript>
+</head>
+
+<body class="is-loading">
+
+<!-- ============================================================
+     OVERLAYS — film grain, scroll progress, custom cursor
+     ============================================================ -->
+<div class="grain" aria-hidden="true"></div>
+
+<div class="progress" aria-hidden="true">
+  <span class="progress__bar" data-progress-bar></span>
+</div>
+
+<div class="cursor" data-cursor aria-hidden="true">
+  <span class="cursor__dot"></span>
+  <span class="cursor__ring"><span class="cursor__label" data-cursor-label></span></span>
+</div>
+
+<!-- ============================================================
+     PRELOADER
+     ============================================================ -->
+<div class="loader" data-loader>
+  <div class="loader__inner">
+    <span class="loader__label mono">booting</span>
+    <span class="loader__count mono" data-loader-count>00</span>
+  </div>
+  <div class="loader__track"><span class="loader__fill" data-loader-fill></span></div>
+</div>
+
+<!-- ============================================================
+     NAV
+     ============================================================ -->
+<header class="nav">
+  <a class="nav__logo" href="#top" data-cursor-label="top">
+    <span class="nav__mark" aria-hidden="true"></span>
+    <span class="nav__name">V.S<span class="nav__blink">_</span></span>
+  </a>
+
+  <nav class="nav__links" aria-label="Primary">
+    <a href="#about" data-scramble>about</a>
+    <a href="#foundations" data-scramble>foundations</a>
+    <a href="#stack" data-scramble>stack</a>
+    <a href="#contact" data-scramble>contact</a>
+  </nav>
+
+  <div class="nav__right">
+    <div class="swatches" role="group" aria-label="Accent colour">
+      <button type="button" class="swatch is-active" data-accent-set="acid" aria-label="Acid accent"></button>
+      <button type="button" class="swatch" data-accent-set="ultra" aria-label="Ultraviolet accent"></button>
+      <button type="button" class="swatch" data-accent-set="ember" aria-label="Ember accent"></button>
+    </div>
+
+    <button type="button" class="burger" data-menu-toggle aria-expanded="false" aria-controls="menu">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span>
+      <span class="sr-only">Menu</span>
+    </button>
+  </div>
+</header>
+
+<div class="menu" id="menu" data-menu hidden>
+  <a href="#about">about</a>
+  <a href="#foundations">foundations</a>
+  <a href="#stack">stack</a>
+  <a href="#contact">contact</a>
+</div>
+
+<main>
+
+  <!-- ============================================================
+       HERO
+       ============================================================ -->
+  <section class="hero" id="top">
+    <canvas class="hero__canvas" data-shader aria-hidden="true"></canvas>
+    <div class="hero__veil" aria-hidden="true"></div>
+
+    <div class="hero__inner">
+      <p class="hero__eyebrow mono" data-reveal>
+        <span class="dot" aria-hidden="true"></span> ai &amp; data science — building the base first
+      </p>
+
+      <h1 class="hero__title">
+        <span class="hero__line"><span data-split>Varun</span></span>
+        <span class="hero__line hero__line--out"><span data-split>Shah</span></span>
+      </h1>
+
+      <div class="hero__foot">
+        <p class="hero__blurb" data-reveal>
+          Second-year AI &amp; Data Science student at DJ Sanghvi. I'm working
+          bottom-up — algorithms and C++ first, then the maths underneath
+          machine learning, then SQL and the data layer, then enough front end
+          to put a working thing in front of a person. Aiming to be the one who
+          can take a problem from a rough idea to something that actually runs.
+        </p>
+        <dl class="hero__facts mono" data-reveal>
+          <div><dt>Study</dt><dd>AI &amp; DS, 2nd yr</dd></div>
+          <div><dt>College</dt><dd>DJ Sanghvi</dd></div>
+          <div><dt>Core</dt><dd>C++ &amp; algorithms</dd></div>
+        </dl>
+      </div>
+    </div>
+
+    <a class="hero__cue mono" href="#about" aria-label="Scroll to about">
+      <span>scroll</span>
+      <span class="hero__cue-line" aria-hidden="true"></span>
+    </a>
+  </section>
+
+  <!-- ============================================================
+       MARQUEE
+       ============================================================ -->
+  <div class="marquee" data-marquee aria-hidden="true">
+    <div class="marquee__track" data-marquee-track>
+      <span class="marquee__group">
+        <em>C++</em><i>✳</i><em>Algorithms</em><i>✳</i><em>SQL</em><i>✳</i>
+        <em>Linear Algebra</em><i>✳</i><em>Python</em><i>✳</i><em>Graphs</em><i>✳</i>
+        <em>JavaScript</em><i>✳</i><em>Probability</em><i>✳</i><em>Dynamic Programming</em><i>✳</i>
+        <em>Java</em><i>✳</i><em>Segment Trees</em><i>✳</i><em>STL</em><i>✳</i>
+      </span>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       ABOUT
+       ============================================================ -->
+  <section class="section about" id="about">
+    <header class="section__head">
+      <span class="section__index mono">01 — about</span>
+      <h2 class="section__title" data-reveal>Depth before breadth.</h2>
+    </header>
+
+    <div class="about__body">
+      <p class="about__lead" data-split-words>
+        I picked the parts that don't expire, and I'm taking them in order.
+        Algorithms and C++ first — they hold their value no matter what the
+        stack looks like in five years. After that the linear algebra and
+        probability that machine learning runs on, then SQL for the data layer,
+        then enough front end to put a working thing in front of someone. Each
+        piece is chosen to make the next one cheaper to learn.
+      </p>
+
+      <p class="about__note mono" data-reveal>
+        Right now: dynamic programming and graphs on LeetCode and Codeforces,
+        linear algebra and probability in coursework, SQL on the data side.
+        Pulling all three into one thing is what comes next.
+      </p>
+
+      <!-- ============ EDIT: stats. Numbers are from your LeetCode profile.
+           `data-count` is the value each one animates up to. ============ -->
+      <ul class="stats" data-reveal>
+        <li><span class="stats__num" data-count="388">0</span><span class="stats__label mono">problems solved</span></li>
+        <li><span class="stats__num" data-count="1476">0</span><span class="stats__label mono">leetcode rating</span></li>
+        <li><span class="stats__num" data-count="366">0</span><span class="stats__label mono">solved in c++</span></li>
+      </ul>
+
+      <!-- Difficulty split. Bar widths are relative to the largest bucket. -->
+      <div class="split" data-reveal>
+        <span class="split__cap mono">what the 388 breaks down into</span>
+        <div class="split__row">
+          <span class="split__label mono">easy</span>
+          <span class="split__bar"><i style="--w:100%"></i></span>
+          <span class="split__val mono">270</span>
+        </div>
+        <div class="split__row">
+          <span class="split__label mono">medium</span>
+          <span class="split__bar"><i style="--w:41%"></i></span>
+          <span class="split__val mono">110</span>
+        </div>
+        <div class="split__row">
+          <span class="split__label mono">hard</span>
+          <span class="split__bar"><i style="--w:3%"></i></span>
+          <span class="split__val mono">8</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOUNDATIONS — pinned horizontal scroll on desktop, swipe on mobile
+       ============================================================ -->
+  <section class="topics" id="foundations" data-horizontal>
+    <div class="topics__sticky">
+      <header class="topics__head">
+        <span class="section__index mono">02 — foundations</span>
+        <span class="topics__hint mono" data-horizontal-hint>scroll →</span>
+      </header>
+
+      <div class="topics__viewport">
+        <div class="topics__track" data-horizontal-track>
+
+          <article class="card" data-tilt>
+            <div class="card__visual card__visual--a" aria-hidden="true"><span class="card__glow"></span></div>
+            <div class="card__body">
+              <span class="card__num mono">01</span>
+              <h3 class="card__title">Algorithms</h3>
+              <p class="card__desc">Two pointers, sliding window, prefix sums, binary search. The habits that turn an O(n²) brute force into something that passes.</p>
+              <ul class="tags mono"><li>Two Pointers</li><li>Sliding Window</li><li>Binary Search</li></ul>
+            </div>
+          </article>
+
+          <article class="card" data-tilt>
+            <div class="card__visual card__visual--b" aria-hidden="true"><span class="card__glow"></span></div>
+            <div class="card__body">
+              <span class="card__num mono">02</span>
+              <h3 class="card__title">Graphs &amp; DP</h3>
+              <p class="card__desc">BFS, DFS, topological sort, disjoint set union and shortest paths, plus knapsack, LIS and bitmask states. The two topics I'm pushing hardest.</p>
+              <ul class="tags mono"><li>BFS / DFS</li><li>DSU</li><li>Knapsack</li><li>Bitmask</li></ul>
+            </div>
+          </article>
+
+          <article class="card" data-tilt>
+            <div class="card__visual card__visual--c" aria-hidden="true"><span class="card__glow"></span></div>
+            <div class="card__body">
+              <span class="card__num mono">03</span>
+              <h3 class="card__title">Data Structures</h3>
+              <p class="card__desc">Segment trees, Fenwick trees, heaps and tries — plus the STL containers that make C++ worth writing contests in.</p>
+              <ul class="tags mono"><li>Segment Tree</li><li>Fenwick</li><li>Trie</li><li>STL</li></ul>
+            </div>
+          </article>
+
+          <article class="card" data-tilt>
+            <div class="card__visual card__visual--d" aria-hidden="true"><span class="card__glow"></span></div>
+            <div class="card__body">
+              <span class="card__num mono">04</span>
+              <h3 class="card__title">Maths for ML</h3>
+              <p class="card__desc">Linear algebra, probability and combinatorics — the AI &amp; Data Science coursework, and the same toolkit contest problems keep reaching for.</p>
+              <ul class="tags mono"><li>Linear Algebra</li><li>Probability</li><li>Combinatorics</li><li>Number Theory</li></ul>
+            </div>
+          </article>
+
+          <article class="card" data-tilt>
+            <div class="card__visual card__visual--e" aria-hidden="true"><span class="card__glow"></span></div>
+            <div class="card__body">
+              <span class="card__num mono">05</span>
+              <h3 class="card__title">Data &amp; SQL</h3>
+              <p class="card__desc">Relational modelling, joins, aggregation and getting the shape of a query right. The half of the degree where the maths turns into something you can actually query.</p>
+              <ul class="tags mono"><li>SQL</li><li>Joins</li><li>Aggregation</li><li>Schema</li></ul>
+            </div>
+          </article>
+
+          <article class="card" data-tilt>
+            <div class="card__visual card__visual--f" aria-hidden="true"><span class="card__glow"></span></div>
+            <div class="card__body">
+              <span class="card__num mono">06</span>
+              <h3 class="card__title">Front End</h3>
+              <p class="card__desc">JavaScript, HTML and CSS written by hand. This site is the evidence — no framework, no build step, one shared animation loop and a WebGL shader behind the hero.</p>
+              <ul class="tags mono"><li>JavaScript</li><li>CSS</li><li>Canvas / WebGL</li></ul>
+            </div>
+          </article>
+
+          <article class="card card--end">
+            <div class="card__body">
+              <h3 class="card__title">Track the work.</h3>
+              <p class="card__desc">Every solved problem and contest rating lives on these. Codolio stitches them together.</p>
+              <ul class="card__links mono">
+                <li><a href="https://leetcode.com/u/varunshah56/" target="_blank" rel="noopener noreferrer" data-cursor-label="open">LeetCode <span aria-hidden="true">↗</span></a></li>
+                <li><a href="https://codeforces.com/profile/varun_shah_56" target="_blank" rel="noopener noreferrer" data-cursor-label="open">Codeforces <span aria-hidden="true">↗</span></a></li>
+                <li><a href="https://codolio.com/profile/cryus069" target="_blank" rel="noopener noreferrer" data-cursor-label="open">Codolio <span aria-hidden="true">↗</span></a></li>
+                <li><a href="https://www.linkedin.com/in/varun-shah-9944a534a/" target="_blank" rel="noopener noreferrer" data-cursor-label="open">LinkedIn <span aria-hidden="true">↗</span></a></li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <div class="topics__rail" aria-hidden="true"><span data-horizontal-rail></span></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       STACK
+       ============================================================ -->
+  <section class="section stack" id="stack">
+    <header class="section__head">
+      <span class="section__index mono">03 — stack</span>
+      <h2 class="section__title" data-reveal>What I write in.</h2>
+    </header>
+
+    <div class="stack__groups" data-reveal>
+      <div class="stack__group">
+        <span class="stack__label mono">languages</span>
+        <ul class="grid">
+          <li class="is-primary" data-scramble>C++</li>
+          <li data-scramble>Java</li>
+          <li data-scramble>Python</li>
+          <li data-scramble>C</li>
+        </ul>
+      </div>
+
+      <div class="stack__group">
+        <span class="stack__label mono">web &amp; data</span>
+        <ul class="grid">
+          <li data-scramble>JavaScript</li>
+          <li data-scramble>HTML</li>
+          <li data-scramble>CSS</li>
+          <li data-scramble>SQL</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT
+       ============================================================ -->
+  <section class="contact" id="contact">
+    <span class="section__index mono">04 — contact</span>
+
+    <h2 class="contact__shout">
+      <span class="contact__line" data-glitch="Let's"><span data-split>Let's</span></span>
+      <span class="contact__line" data-glitch="talk"><span data-split>talk</span></span>
+      <span class="contact__line" data-glitch="code"><span data-split>code</span></span>
+    </h2>
+
+    <div class="contact__actions">
+      <button type="button" class="btn btn--lg" data-copy="varunshah0010@gmail.com" data-magnetic data-cursor-label="copy">
+        <span data-copy-text>varunshah0010@gmail.com</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9h10v10H9zM5 15V5h10"/></svg>
+      </button>
+
+      <div class="profiles">
+        <span class="profiles__label mono">profiles</span>
+        <ul class="profiles__list mono">
+          <li>
+            <a href="https://www.linkedin.com/in/varun-shah-9944a534a/" target="_blank" rel="noopener noreferrer" data-cursor-label="open">
+              <span class="profiles__name">LinkedIn</span>
+              <span class="profiles__handle">varun-shah-9944a534a</span>
+              <span class="profiles__arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://leetcode.com/u/varunshah56/" target="_blank" rel="noopener noreferrer" data-cursor-label="open">
+              <span class="profiles__name">LeetCode</span>
+              <span class="profiles__handle">varunshah56</span>
+              <span class="profiles__arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://codeforces.com/profile/varun_shah_56" target="_blank" rel="noopener noreferrer" data-cursor-label="open">
+              <span class="profiles__name">Codeforces</span>
+              <span class="profiles__handle">varun_shah_56</span>
+              <span class="profiles__arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://codolio.com/profile/cryus069" target="_blank" rel="noopener noreferrer" data-cursor-label="open">
+              <span class="profiles__name">Codolio</span>
+              <span class="profiles__handle">cryus069</span>
+              <span class="profiles__arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer mono">
+  <span>© 2026 — varun shah</span>
+  <span class="footer__clock" data-clock>--:--:--</span>
+  <a href="#top" data-cursor-label="top">back to top ↑</a>
+</footer>
+
+<!-- Scripts are classic (non-module) so this works from file:// as well as a host. -->
+<script src="js/utils.js"></script>
+<script src="js/shader.js"></script>
+<script src="js/cursor.js"></script>
+<script src="js/motion.js"></script>
+<script src="js/main.js"></script>
+
+<!-- Failsafe: if anything above threw, never leave the page stuck behind
+     the preloader with scrolling locked. -->
+<script>
+  setTimeout(function () {
+    document.body.classList.remove('is-loading');
+    var l = document.querySelector('[data-loader]');
+    if (l) l.classList.add('is-done');
+  }, 6000);
+</script>
+</body>
+</html>

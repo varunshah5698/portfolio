@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+._*
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Vercel CLI local state
+.vercel
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Nothing in this project needs npm, but just in case
+node_modules/
+*.log
